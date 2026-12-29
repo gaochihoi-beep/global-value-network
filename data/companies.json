@@ -1,0 +1,3144 @@
+[
+  {
+    "company_id": "adbe",
+    "name": "Adobe",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "ADBE",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "创意软件",
+      "PDF"
+    ],
+    "products": [
+      "创意软件",
+      "PDF"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "amd",
+    "name": "Advanced Micro Devices",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "AMD",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "CPU",
+      "GPU"
+    ],
+    "products": [
+      "CPU",
+      "GPU"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "abnb",
+    "name": "Airbnb",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "ABNB",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "住宿预订"
+    ],
+    "products": [
+      "住宿预订"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "googl",
+    "name": "Alphabet",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "GOOGL",
+        "exchange": null
+      },
+      {
+        "ticker": "GOOG",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "搜索",
+      "广告",
+      "云服务"
+    ],
+    "products": [
+      "搜索",
+      "广告",
+      "云服务"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "amzn",
+    "name": "Amazon",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "AMZN",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "电商",
+      "云服务"
+    ],
+    "products": [
+      "电商",
+      "云服务"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "aep",
+    "name": "American Electric Power",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "AEP",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "能源工业",
+      "电力"
+    ],
+    "products": [
+      "电力"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "amgn",
+    "name": "Amgen",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "AMGN",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "医疗健康",
+      "生物制药"
+    ],
+    "products": [
+      "生物制药"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "adi",
+    "name": "Analog Devices",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "ADI",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "模拟芯片"
+    ],
+    "products": [
+      "模拟芯片"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "ant",
+    "name": "Anthropic",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "ANT",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "大语言模型"
+    ],
+    "products": [
+      "大语言模型"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "aapl",
+    "name": "Apple",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "AAPL",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "智能手机",
+      "电脑",
+      "服务"
+    ],
+    "products": [
+      "智能手机",
+      "电脑",
+      "服务"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "amat",
+    "name": "Applied Materials",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "AMAT",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "半导体设备"
+    ],
+    "products": [
+      "半导体设备"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "app",
+    "name": "AppLovin",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "APP",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "移动广告"
+    ],
+    "products": [
+      "移动广告"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "arm",
+    "name": "Arm Holdings",
+    "region": "英国",
+    "securities": [
+      {
+        "ticker": "ARM",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "处理器IP"
+    ],
+    "products": [
+      "处理器IP"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "asml",
+    "name": "ASML",
+    "region": "荷兰",
+    "securities": [
+      {
+        "ticker": "ASML",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "光刻机"
+    ],
+    "products": [
+      "光刻机"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "alab",
+    "name": "Astera Labs",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "ALAB",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "互连芯片"
+    ],
+    "products": [
+      "互连芯片"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "adsk",
+    "name": "Autodesk",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "ADSK",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "设计软件"
+    ],
+    "products": [
+      "设计软件"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "adp",
+    "name": "Automatic Data Processing",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "ADP",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "薪资服务"
+    ],
+    "products": [
+      "薪资服务"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "axon",
+    "name": "Axon Enterprise",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "AXON",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "能源工业",
+      "执法记录仪"
+    ],
+    "products": [
+      "执法记录仪"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "bkr",
+    "name": "Baker Hughes",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "BKR",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "能源工业",
+      "油田服务"
+    ],
+    "products": [
+      "油田服务"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "bkng",
+    "name": "Booking Holdings",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "BKNG",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "旅行预订"
+    ],
+    "products": [
+      "旅行预订"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "avgo",
+    "name": "Broadcom",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "AVGO",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "网络芯片",
+      "软件"
+    ],
+    "products": [
+      "网络芯片",
+      "软件"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "cdns",
+    "name": "Cadence Design Systems",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "CDNS",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "EDA"
+    ],
+    "products": [
+      "EDA"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "ctas",
+    "name": "Cintas",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "CTAS",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "工服租赁"
+    ],
+    "products": [
+      "工服租赁"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "csco",
+    "name": "Cisco",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "CSCO",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "网络设备"
+    ],
+    "products": [
+      "网络设备"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "ccep",
+    "name": "Coca-Cola Europacific Partners",
+    "region": "英国",
+    "securities": [
+      {
+        "ticker": "CCEP",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "饮料装瓶"
+    ],
+    "products": [
+      "饮料装瓶"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "cmcsa",
+    "name": "Comcast",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "CMCSA",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "通信与存储",
+      "宽带",
+      "媒体"
+    ],
+    "products": [
+      "宽带",
+      "媒体"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "ceg",
+    "name": "Constellation Energy",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "CEG",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "能源工业",
+      "发电"
+    ],
+    "products": [
+      "发电"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "cprt",
+    "name": "Copart",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "CPRT",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "车辆拍卖"
+    ],
+    "products": [
+      "车辆拍卖"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "cost",
+    "name": "Costco",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "COST",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "仓储零售"
+    ],
+    "products": [
+      "仓储零售"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "crwd",
+    "name": "CrowdStrike",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "CRWD",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "终端安全"
+    ],
+    "products": [
+      "终端安全"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "csx",
+    "name": "CSX",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "CSX",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "能源工业",
+      "铁路货运"
+    ],
+    "products": [
+      "铁路货运"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "ddog",
+    "name": "Datadog",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "DDOG",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "云监控"
+    ],
+    "products": [
+      "云监控"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "fang",
+    "name": "Diamondback Energy",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "FANG",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "能源工业",
+      "油气"
+    ],
+    "products": [
+      "油气"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "dash",
+    "name": "DoorDash",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "DASH",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "配送"
+    ],
+    "products": [
+      "配送"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "exc",
+    "name": "Exelon",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "EXC",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "能源工业",
+      "电力"
+    ],
+    "products": [
+      "电力"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "fast",
+    "name": "Fastenal",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "FAST",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "能源工业",
+      "工业紧固件"
+    ],
+    "products": [
+      "工业紧固件"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "fer",
+    "name": "Ferrovial",
+    "region": "荷兰",
+    "securities": [
+      {
+        "ticker": "FER",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "能源工业",
+      "交通基建"
+    ],
+    "products": [
+      "交通基建"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "ftnt",
+    "name": "Fortinet",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "FTNT",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "网络安全"
+    ],
+    "products": [
+      "网络安全"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "gehc",
+    "name": "GE HealthCare",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "GEHC",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "医疗健康",
+      "医学影像"
+    ],
+    "products": [
+      "医学影像"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "gm",
+    "name": "General Motors",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "GM",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "能源工业",
+      "汽车"
+    ],
+    "products": [
+      "汽车"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "gild",
+    "name": "Gilead Sciences",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "GILD",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "医疗健康",
+      "抗病毒药物"
+    ],
+    "products": [
+      "抗病毒药物"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "hlt",
+    "name": "Hilton Worldwide",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "HLT",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "酒店"
+    ],
+    "products": [
+      "酒店"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "hona",
+    "name": "Honeywell Aerospace",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "HONA",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "能源工业",
+      "航空系统"
+    ],
+    "products": [
+      "航空系统"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "hon",
+    "name": "Honeywell International",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "HON",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "能源工业",
+      "工业自动化"
+    ],
+    "products": [
+      "工业自动化"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "idxx",
+    "name": "IDEXX Laboratories",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "IDXX",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "医疗健康",
+      "兽医诊断"
+    ],
+    "products": [
+      "兽医诊断"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "intc",
+    "name": "Intel",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "INTC",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "CPU",
+      "代工"
+    ],
+    "products": [
+      "CPU",
+      "代工"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "intu",
+    "name": "Intuit",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "INTU",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "财税软件"
+    ],
+    "products": [
+      "财税软件"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "isrg",
+    "name": "Intuitive Surgical",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "ISRG",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "医疗健康",
+      "手术机器人"
+    ],
+    "products": [
+      "手术机器人"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "kdp",
+    "name": "Keurig Dr Pepper",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "KDP",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "饮料"
+    ],
+    "products": [
+      "饮料"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "kmb",
+    "name": "Kimberly-Clark",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "KMB",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "个人护理"
+    ],
+    "products": [
+      "个人护理"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "klac",
+    "name": "KLA",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "KLAC",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "晶圆检测"
+    ],
+    "products": [
+      "晶圆检测"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "lrcx",
+    "name": "Lam Research",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "LRCX",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "刻蚀设备"
+    ],
+    "products": [
+      "刻蚀设备"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "lin",
+    "name": "Linde",
+    "region": "爱尔兰",
+    "securities": [
+      {
+        "ticker": "LIN",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "能源工业",
+      "工业气体"
+    ],
+    "products": [
+      "工业气体"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "lite",
+    "name": "Lumentum",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "LITE",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "光通信"
+    ],
+    "products": [
+      "光通信"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "mar",
+    "name": "Marriott International",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "MAR",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "酒店"
+    ],
+    "products": [
+      "酒店"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "mrvl",
+    "name": "Marvell Technology",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "MRVL",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "数据中心芯片"
+    ],
+    "products": [
+      "数据中心芯片"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "mdln",
+    "name": "Medline",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "MDLN",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "医疗健康",
+      "医疗耗材"
+    ],
+    "products": [
+      "医疗耗材"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "meli",
+    "name": "MercadoLibre",
+    "region": "乌拉圭",
+    "securities": [
+      {
+        "ticker": "MELI",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "电商",
+      "支付"
+    ],
+    "products": [
+      "电商",
+      "支付"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "meta",
+    "name": "Meta Platforms",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "META",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "社交",
+      "广告"
+    ],
+    "products": [
+      "社交",
+      "广告"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "mu",
+    "name": "Micron Technology",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "MU",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "存储芯片"
+    ],
+    "products": [
+      "存储芯片"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "msft",
+    "name": "Microsoft",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "MSFT",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "办公软件",
+      "云服务"
+    ],
+    "products": [
+      "办公软件",
+      "云服务"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "mrna",
+    "name": "Moderna",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "MRNA",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "医疗健康",
+      "疫苗"
+    ],
+    "products": [
+      "疫苗"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "mdlz",
+    "name": "Mondelez International",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "MDLZ",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "零食"
+    ],
+    "products": [
+      "零食"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "mpwr",
+    "name": "Monolithic Power Systems",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "MPWR",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "电源芯片"
+    ],
+    "products": [
+      "电源芯片"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "mnst",
+    "name": "Monster Beverage",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "MNST",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "能量饮料"
+    ],
+    "products": [
+      "能量饮料"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "nbis",
+    "name": "Nebius Group",
+    "region": "荷兰",
+    "securities": [
+      {
+        "ticker": "NBIS",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "AI云服务"
+    ],
+    "products": [
+      "AI云服务"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "nflx",
+    "name": "Netflix",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "NFLX",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "流媒体"
+    ],
+    "products": [
+      "流媒体"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "nvda",
+    "name": "NVIDIA",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "NVDA",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "GPU",
+      "网络设备"
+    ],
+    "products": [
+      "GPU",
+      "网络设备"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "nxpi",
+    "name": "NXP Semiconductors",
+    "region": "荷兰",
+    "securities": [
+      {
+        "ticker": "NXPI",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "车用芯片"
+    ],
+    "products": [
+      "车用芯片"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "orly",
+    "name": "O’Reilly Automotive",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "ORLY",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "汽车配件"
+    ],
+    "products": [
+      "汽车配件"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "pcar",
+    "name": "PACCAR",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "PCAR",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "能源工业",
+      "卡车"
+    ],
+    "products": [
+      "卡车"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "pltr",
+    "name": "Palantir",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "PLTR",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "数据分析"
+    ],
+    "products": [
+      "数据分析"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "panw",
+    "name": "Palo Alto Networks",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "PANW",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "网络安全"
+    ],
+    "products": [
+      "网络安全"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "payx",
+    "name": "Paychex",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "PAYX",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "薪资服务"
+    ],
+    "products": [
+      "薪资服务"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "pypl",
+    "name": "PayPal",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "PYPL",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "支付"
+    ],
+    "products": [
+      "支付"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "pdd",
+    "name": "PDD Holdings",
+    "region": "中国",
+    "securities": [
+      {
+        "ticker": "PDD",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "电商"
+    ],
+    "products": [
+      "电商"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "pep",
+    "name": "PepsiCo",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "PEP",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "饮料",
+      "零食"
+    ],
+    "products": [
+      "饮料",
+      "零食"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "qcom",
+    "name": "Qualcomm",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "QCOM",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "通信芯片",
+      "专利"
+    ],
+    "products": [
+      "通信芯片",
+      "专利"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "regn",
+    "name": "Regeneron Pharmaceuticals",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "REGN",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "医疗健康",
+      "抗体药物"
+    ],
+    "products": [
+      "抗体药物"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "rklb",
+    "name": "Rocket Lab",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "RKLB",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "能源工业",
+      "航天发射"
+    ],
+    "products": [
+      "航天发射"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "rop",
+    "name": "Roper Technologies",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "ROP",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "垂直软件"
+    ],
+    "products": [
+      "垂直软件"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "rost",
+    "name": "Ross Stores",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "ROST",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "折扣零售"
+    ],
+    "products": [
+      "折扣零售"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "sndk",
+    "name": "Sandisk",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "SNDK",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "通信与存储",
+      "闪存"
+    ],
+    "products": [
+      "闪存"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "stx",
+    "name": "Seagate Technology",
+    "region": "爱尔兰",
+    "securities": [
+      {
+        "ticker": "STX",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "通信与存储",
+      "硬盘"
+    ],
+    "products": [
+      "硬盘"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "shop",
+    "name": "Shopify",
+    "region": "加拿大",
+    "securities": [
+      {
+        "ticker": "SHOP",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "电商软件"
+    ],
+    "products": [
+      "电商软件"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "spcx",
+    "name": "SpaceX",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "SPCX",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "能源工业",
+      "航天发射",
+      "卫星通信"
+    ],
+    "products": [
+      "航天发射",
+      "卫星通信"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "sbux",
+    "name": "Starbucks",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "SBUX",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "咖啡"
+    ],
+    "products": [
+      "咖啡"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "mstr",
+    "name": "Strategy",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "MSTR",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "商业智能",
+      "比特币"
+    ],
+    "products": [
+      "商业智能",
+      "比特币"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "snps",
+    "name": "Synopsys",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "SNPS",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "EDA"
+    ],
+    "products": [
+      "EDA"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "tmus",
+    "name": "T-Mobile US",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "TMUS",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "通信与存储",
+      "移动通信"
+    ],
+    "products": [
+      "移动通信"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "ttwo",
+    "name": "Take-Two Interactive",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "TTWO",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "游戏"
+    ],
+    "products": [
+      "游戏"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "ter",
+    "name": "Teradyne",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "TER",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "测试设备"
+    ],
+    "products": [
+      "测试设备"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "tsla",
+    "name": "Tesla",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "TSLA",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "能源工业",
+      "电动汽车",
+      "储能"
+    ],
+    "products": [
+      "电动汽车",
+      "储能"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "txn",
+    "name": "Texas Instruments",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "TXN",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "半导体",
+      "模拟芯片"
+    ],
+    "products": [
+      "模拟芯片"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "tri",
+    "name": "Thomson Reuters",
+    "region": "加拿大",
+    "securities": [
+      {
+        "ticker": "TRI",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "法律信息"
+    ],
+    "products": [
+      "法律信息"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "vrtx",
+    "name": "Vertex Pharmaceuticals",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "VRTX",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "医疗健康",
+      "罕见病药物"
+    ],
+    "products": [
+      "罕见病药物"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "wmt",
+    "name": "Walmart",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "WMT",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "消费与服务",
+      "零售"
+    ],
+    "products": [
+      "零售"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "wdc",
+    "name": "Western Digital",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "WDC",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "通信与存储",
+      "硬盘"
+    ],
+    "products": [
+      "硬盘"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "wday",
+    "name": "Workday",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "WDAY",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "数字科技",
+      "人力资源软件"
+    ],
+    "products": [
+      "人力资源软件"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  },
+  {
+    "company_id": "xel",
+    "name": "Xcel Energy",
+    "region": "美国",
+    "securities": [
+      {
+        "ticker": "XEL",
+        "exchange": null
+      }
+    ],
+    "logo": null,
+    "tags": [
+      "能源工业",
+      "电力"
+    ],
+    "products": [
+      "电力"
+    ],
+    "market_cap": null,
+    "currency": "USD",
+    "price": null,
+    "change_pct": null,
+    "pe": null,
+    "ps": null,
+    "revenue": null,
+    "net_income": null,
+    "trend": [],
+    "updated_at": null,
+    "source_url": null,
+    "index_verified": false
+  }
+]
