@@ -17,6 +17,12 @@ html[lang=en] .tabs button{padding-inline:4px}html[lang=en] .tools{font-size:13p
 @media(max-width:1230px){#notice{display:none}.tools{overflow-x:auto;white-space:nowrap}#count{display:none}}
 @media(max-width:790px){header{flex-wrap:wrap}header h1{font-size:15px}.search{flex:1 0 38%;order:4}#language{order:0;margin-left:auto;padding:5px 8px}html[lang=en] .tools{font-size:11px}header button{order:5}#hits{left:0;right:auto}#tip{max-width:90vw}}
 @media(max-width:510px){.tabs button{font-size:11px}.ring{width:90px;height:90px}.ring b{width:62px;height:62px}.split{gap:10px}.split .flex{font-size:11px}header h1{font-size:14px}.metric{font-size:11px}.metric b{font-size:13px}header button{padding:6px}header{column-gap:5px}html[lang=en] header h1{font-size:13px}}
+.touchHint{display:none}
+@media(any-pointer:coarse){
+ .touchHint{display:block;position:absolute;bottom:14px;right:12px;font-size:11px;color:#a1b9ce;background:#091320dd;padding:4px 7px;border-radius:6px;pointer-events:none}
+ #map{-webkit-touch-callout:none;-webkit-user-select:none}
+}
+@media(max-width:315px){.touchHint{display:none}}
 </style></head><body>
 <header><svg width="40" height="40" viewBox="0 0 40 40" stroke="#59e6c6" fill="#59e6c6" stroke-width="2"><path fill="none" d="M7 12L25 5L33 27L15 34Z M7 12L33 27M15 34L25 5"/><circle cx="7" cy="12" r="4"/><circle cx="25" cy="5" r="4"/><circle cx="33" cy="27" r="4"/><circle cx="15" cy="34" r="4"/></svg><div><h1>Global Corporate Value Network</h1><small>MARKETS  /  COMPANIES  /  PRODUCTS</small></div>
 <div class="search"><input type="search" id="q" placeholder="Company, ticker or product  /"><div id="hits"></div></div><div class="sub" id="notice"></div><button id="update">↻ Refresh caps</button><button onclick="$('info').showModal()">Sources</button><a id="language" href="index.html" hreflang="zh-CN" lang="zh-CN">中文 ⇄</a></header>
@@ -24,7 +30,7 @@ html[lang=en] .tabs button{padding-inline:4px}html[lang=en] .tools{font-size:13p
 <nav id="nav"></nav>
 <div class="tools"><select id="region" aria-label="Region"><option value="">All regions</option><option>China</option><option>Japan</option><option>South Korea</option><option>United States</option><option>Taiwan</option></select><select id="sector" aria-label="Industry"><option value="">All industries</option></select><select id="metric" aria-label="Size by"><option>Market cap · Area</option><option>Market cap · Log</option><option>Equal sizes</option></select>
 <button id="rival" class="on">Competition</button><button id="terminal" class="on">End markets</button><button id="labels">Products</button><span class="grow"></span><span class="sub" id="count"></span><button id="reset">↺ Reset</button></div>
-<main><div id="canvas"><svg id="map" xmlns="http://www.w3.org/2000/svg"></svg><div class="controls"><button onclick="zoom(1.25)">＋</button> <button onclick="zoom(.8)">−</button> <button onclick="fit()">Fit</button></div></div><aside id="side"></aside></main>
+<main><div id="canvas"><svg id="map" xmlns="http://www.w3.org/2000/svg"></svg><span class="touchHint">Pinch to zoom · Drag to pan</span><div class="controls"><button onclick="zoom(1.25)">＋</button> <button onclick="zoom(.8)">−</button> <button onclick="fit()">Fit</button></div></div><aside id="side"></aside></main>
 <footer><span class="mint">━▶ Amount known</span><span style="color:#90b7ed">┄▶ Unknown amount</span><span style="color:#c3a0ff">┄▶ User access</span><span style="color:#ff996c">┄┄ Competition</span><span style="color:#edba64">◇ Investments / estimates</span><span class="grow"></span><span id="caption">Hover for value · Click for financials · Scroll to zoom</span></footer>
 <div hidden id="tip"></div>
 <dialog id="info"><button class="exit" onclick="this.parentElement.close()">×</button><h2>Sources and methodology</h2>
@@ -343,29 +349,71 @@ function highlight(k=''){
  map.querySelectorAll('[data-i]').forEach(g=>{const e=E[g.dataset.i];g.classList.toggle('dim',!!k&&e.a!==k&&e.b!==k)})
 }
 function locate(e){return e.target.closest('[data-key],[data-i]')?.dataset||{}}
+const contacts=new Map()
+let pinch=null
+function spread(){
+ const [a,b]=contacts.values(),rect=map.getBoundingClientRect()
+ return {x:(a.x+b.x)/2-rect.left,y:(a.y+b.y)/2-rect.top,
+         distance:Math.max(1,Math.hypot(b.x-a.x,b.y-a.y))}
+}
+function startPinch(){
+ const {x,y,distance}=spread()
+ // Keep the same point in the graph under the midpoint of the fingers.
+ pinch={x:(x-ox)/scale,y:(y-oy)/scale,scale,distance}
+ drag=null
+}
 map.onpointerdown=e=>{
- const {key,i}=locate(e)
- drag={x:e.clientX,y:e.clientY,key,i,moved:false}
- map.setPointerCapture(e.pointerId);tip.hidden=true
+ if(e.button!==0)return
+ const {key,i}=locate(e),p={x:e.clientX,y:e.clientY}
+ map.setPointerCapture(e.pointerId)
+ contacts.set(e.pointerId,p)
+ tip.hidden=true
+ if(contacts.size===1)drag={...p,key,i,moved:false}
+ else if(contacts.size===2){highlight();startPinch()}
 }
 map.onpointermove=e=>{
  const x=e.clientX,y=e.clientY
- if(drag){
+ if(contacts.has(e.pointerId)){
+  contacts.set(e.pointerId,{x,y})
+  if(pinch){
+   const mid=spread()
+   scale=Math.min(10,Math.max(.06,pinch.scale*mid.distance/pinch.distance))
+   ox=mid.x-pinch.x*scale;oy=mid.y-pinch.y*scale
+   transform()
+   return
+  }
+  if(!drag)return
   const dx=x-drag.x,dy=y-drag.y
   if(!drag.moved&&Math.hypot(dx,dy)<4)return
   drag.moved=true;drag.x=x;drag.y=y
-  if(drag.key){P[drag.key][0]+=dx/scale;P[drag.key][1]+=dy/scale;redraw()}
+  if(drag.key&&P[drag.key]){P[drag.key][0]+=dx/scale;P[drag.key][1]+=dy/scale;redraw()}
   else{ox+=dx;oy+=dy;transform()}
   return
  }
+ if(contacts.size||e.pointerType==='touch')return
  const {key,i}=locate(e),edge=E[i],c=C[key]
  highlight(key);if(!key&&!edge){tip.hidden=true;return}
  tip.innerHTML=edge?`<b>${flow(edge)}</b><br>${edge.p} · ${amount(edge)}<br><span class="sub">${edge.d}  Click for evidence</span>`:c?`<b>${ticker(key)} · ${name(key)}</b><br>${about(key)}  ${money(c.cap)}  ${c.date||''}<br><span class="sub">${c.products}</span>`:N(key)
  tip.hidden=false;tip.style.left=Math.min(innerWidth-tip.offsetWidth-8,x+15)+'px';tip.style.top=Math.min(innerHeight-tip.offsetHeight-10,y+16)+'px'
 }
 map.onpointerleave=()=>{highlight();tip.hidden=true}
-map.onpointercancel=()=>drag=null
-map.onpointerup=()=>{const a=drag;drag=null;if(!a||a.moved)return;if(a.key)choose(a.key);else if(a.i!==undefined)inspect(+a.i);else if(side.classList.contains('open'))closeSide()}
+function releaseContact(e){
+ if(!contacts.delete(e.pointerId))return
+ if(contacts.size>=2){startPinch();return}
+ pinch=null
+ if(contacts.size===1){
+  // Continue panning with the remaining finger without triggering a tap.
+  drag={...contacts.values().next().value,moved:true}
+  return
+ }
+ const a=drag;drag=null
+ if(e.type!=='pointerup'||!a||a.moved)return
+ if(a.key)choose(a.key)
+ else if(a.i!==undefined)inspect(+a.i)
+ else if(side.classList.contains('open'))closeSide()
+}
+map.onpointerup=map.onpointercancel=map.onlostpointercapture=releaseContact
+window.addEventListener('blur',()=>{contacts.clear();drag=pinch=null;tip.hidden=true})
 map.onwheel=e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.0015),e.clientX,e.clientY-map.getBoundingClientRect().top)}
 const N=name,alt={SPCX:'星链 太空探索 Starlink',GOOGL:'谷歌 谷歌广告',META:'脸书 Instagram',BYTE:'字节 跳动 bytedance 抖音',OAI:'Open AI',AAPL:'苹果 iPhone',MSFT:'Azure',AMZN:'AWS','2317':'鸿海 Foxconn','0700':'腾讯控股'}
 const searchAliases={"ADBE": " 创意软件 · PDF Creative software · PDF", "AMD": " CPU · GPU EPYC CPU EPYC Milan MI300X MI450 加速器 MI450 accelerators", "ABNB": " 住宿预订 Lodging reservations", "GOOGL": "Google 搜索 · YouTube · 广告网络 · 云计算 Search · YouTube · Ad network · Cloud Search · YouTube · Google Network · Google Cloud 地面站托管 Ground station hosting TPU 算力 TPU compute 云计算服务 Cloud computing 搜索及其他广告 Search & other ads YouTube 广告 YouTube ads Google 广告网络 Google Network ads Google 搜索 Google Search YouTube 视频 YouTube videos 程序化广告采购 Programmatic ad buying Google Cloud 算力 Google Cloud compute Gemini ", "AMZN": "亚马逊 电商 · 云服务 E-commerce · Cloud services 电商 · AWS Trainium2 算力 Trainium2 compute 亚马逊广告服务 Amazon ad services 商品发现与购物 Discovery & shopping AWS 算力 AWS compute", "AEP": " 电力 Electric power", "AMGN": " 生物制药 Biopharma", "ADI": " 模拟芯片 Analog chips", "ANT": "Anthropic 大语言模型 Large language models 大语言模型 LLM Claude Sonnet 4.6  Claude Sonnet Claude Opus 4.6 Claude", "AAPL": "苹果 智能手机 · 电脑 · 服务 Smartphones · Computers · Services iPhone · Mac · Services iPhone  Apple Watch 全球智能手机 Global smartphones", "AMAT": "应用材料 半导体设备 Semiconductor equipment  薄膜沉积设备 Film deposition tools", "APP": " 移动广告 Mobile advertising 移动广告平台 Mobile ad platform", "ARM": " 处理器IP Processor IP CPU IP Neoverse V2 Neoverse N2 Neoverse V1", "ASML": "阿斯麦 光刻机 Lithography systems 光刻机 Lithography High-NA EUV  EUV 光刻机 EUV lithography", "ALAB": " 互连芯片 Interconnect chips", "ADSK": " 设计软件 Design software", "ADP": " 薪资服务 Payroll services", "AXON": " 执法记录仪 Body cameras", "BKR": " 油田服务 Oilfield services", "BKNG": " 旅行预订 Travel bookings", "AVGO": "博通 网络芯片 · 软件 Network chips · Software  FBAR 滤波器 FBAR filters 无线连接芯片 Wireless connectivity chips TPU v5e 设计 TPU v5e design 定制 AI 加速器 Custom AI accelerators", "CDNS": " EDA", "CTAS": " 工服租赁 Uniform rentals", "CSCO": " 网络设备 Network equipment", "CCEP": " 饮料装瓶 Beverage bottling", "CMCSA": " 宽带 · 媒体 Broadband · Media", "CEG": " 发电 Power generation Clinton 核电 Clinton nuclear power Crane 核电 Crane nuclear power", "CPRT": " 车辆拍卖 Vehicle auctions", "COST": " 仓储零售 Warehouse retail", "CRWD": " 终端安全 Endpoint security", "CSX": " 铁路货运 Rail freight", "DDOG": " 云监控 Cloud monitoring", "FANG": " 油气 Oil and gas", "DASH": " 配送 Delivery", "EXC": " 电力 Electric power", "FAST": " 工业紧固件 Industrial fasteners", "FER": " 交通基建 Transport infrastructure", "FTNT": " 网络安全 Cybersecurity", "GEHC": " 医学影像 Medical imaging", "GM": " 汽车 Automotive", "GILD": " 抗病毒药物 Antivirals", "HLT": " 酒店 Hotels", "HONA": " 航空系统 Aerospace systems", "HON": " 工业自动化 Industrial automation", "IDXX": " 兽医诊断 Veterinary diagnostics", "INTC": "英特尔 CPU · 代工 CPUs · Foundry  Ice Lake CPU Cascade Lake Xeon Ice Lake", "INTU": " 财税软件 Accounting and tax software", "ISRG": " 手术机器人 Surgical robots", "KDP": " 饮料 Beverages", "KMB": " 个人护理 Personal care", "KLAC": "科磊 晶圆检测 Wafer inspection  晶圆检测设备 Wafer inspection tools", "LRCX": "泛林集团 刻蚀设备 Etching equipment ", "LIN": " 工业气体 Industrial gases", "LITE": " 光通信 Optical communications", "MAR": " 酒店 Hotels", "MRVL": " 数据中心芯片 Data center chips Data Center 芯片", "MDLN": " 医疗耗材 Medical supplies", "MELI": " 电商 · 支付 E-commerce · Payments", "META": "Meta Facebook · Instagram · 社交广告 Facebook · Instagram · Social ads  Meta 广告 Meta ads Facebook 社交 Facebook social Instagram 内容 Instagram content 数字广告预算 Digital ad spending", "MU": "美光 存储芯片 Memory chips  HBM4 NAND 闪存 NAND flash", "MSFT": "微软 办公软件 · 云服务 Productivity software · Cloud services Microsoft 365 · Azure Azure 算力 Azure compute 搜索广告 Search ads Azure 云服务 Azure cloud services 游戏主机 Game consoles Xbox ", "MRNA": " 疫苗 Vaccines", "MDLZ": " 零食 Snacks", "MPWR": " 电源芯片 Power chips", "MNST": " 能量饮料 Energy drinks", "NBIS": " AI云服务 AI cloud services GPU 云容量 GPU cloud capacity Rubin 算力 Rubin compute", "NFLX": " 流媒体 Streaming", "NVDA": "英伟达 GPU · 网络设备 GPUs · Network equipment  H100 GPU AI 工厂 GPU AI factory GPUs 数据中心 GPU Data center GPUs RTX PRO 5500 订单 RTX PRO 5500 orders DRIVE Orin", "NXPI": " 车用芯片 Automotive chips", "ORLY": " 汽车配件 Auto parts", "PCAR": " 卡车 Trucks", "PLTR": " 数据分析 Data analytics", "PANW": " 网络安全 Cybersecurity", "PAYX": " 薪资服务 Payroll services", "PYPL": " 支付 Payments", "PDD": "拼多多 电商 E-commerce  Pinduoduo", "PEP": " 饮料 · 零食 Beverages · Snacks", "QCOM": "高通 通信芯片 · 专利 Communications chips · Patents  5G 基带 5G modems 骁龙 8 至尊版 Snapdragon 8 Elite", "REGN": " 抗体药物 Antibody therapies", "RKLB": " 航天发射 Space launches", "ROP": " 垂直软件 Industry software", "ROST": " 折扣零售 Discount retail", "SNDK": "闪迪 闪存 Flash memory  NAND 闪存 NAND flash", "STX": " 硬盘 Hard drives", "SHOP": " 电商软件 E-commerce software", "SPCX": " 航天发射 · 卫星通信 Space launches · Satellite communications 卫星短信 Satellite messaging 机载宽带 In-flight broadband Starlink 宽带 Starlink broadband", "SBUX": " 咖啡 Coffee", "MSTR": " 商业智能 · 比特币 Business intelligence · Bitcoin", "SNPS": " EDA", "TMUS": " 移动通信 Mobile services T-Satellite", "TTWO": " 游戏 Gaming", "TER": " 测试设备 Test equipment", "TSLA": "特斯拉 电动汽车 · 储能 Electric vehicles · Energy storage  纯电动汽车 Battery electric vehicles", "TXN": " 模拟芯片 Analog chips", "TRI": " 法律信息 Legal information", "VRTX": " 罕见病药物 Rare disease treatments", "WMT": " 零售 Retail 零售媒体广告 Retail media ads", "WDC": " 硬盘 Hard drives", "WDAY": " 人力资源软件 HR software", "XEL": " 电力 Electric power", "GLW": " 特种玻璃 Specialty glass iPhone 盖板玻璃 iPhone cover glass Apple Watch 盖板玻璃 Apple Watch cover glass", "UAL": " 航空客运 Passenger airlines 机上 Wi-Fi In-flight Wi-Fi", "CRWV": " GPU 云计算 GPU cloud GPU Cloud AI 云容量 AI cloud capacity GPU 云容量 GPU cloud capacity", "005930": "三星电子 存储 · 晶圆代工 Memory · Foundry  AI6 代工 AI6 fabrication 8N 晶圆代工 8N fabrication DRAM 供应意向 Planned DRAM supply Galaxy S25 全球智能手机 Global smartphones 高带宽内存 HBM High bandwidth memory 晶圆代工 Foundry NAND 闪存 NAND flash", "000660": "SK 海力士 HBM · DRAM  HBM3 DRAM 供应意向 Planned DRAM supply 高带宽内存 HBM High bandwidth memory", "2330": "台积电 晶圆代工 · 封装 Foundry · Packaging  Hopper 4N 代工 Hopper 4N fabrication Blackwell 代工 Blackwell fabrication Genoa 5nm 代工 Genoa 5 nm fabrication N3 晶圆代工 N3 fabrication 熊本合资厂出资 Kumamoto joint venture 晶圆代工 Foundry", "2317": "富士康 电子制造 · 服务器 Electronics manufacturing · Servers  iPhone 组装 iPhone assembly GB200 服务器制造 GB200 server manufacturing", "AMKR": " 先进封装 Advanced packaging", "ANET": " 网络交换机 Network switches 7700R4 交换机 7700R4 switches", "OAI": "OpenAI ChatGPT · 大模型 ChatGPT · Foundation models  通用 AI 助手 General AI assistants Azure OpenAI 模型 Azure OpenAI models ChatGPT 集成 ChatGPT integration ChatGPT", "BYTE": "字节跳动 抖音 · TikTok · 豆包 Douyin · TikTok · Doubao 抖音 · TikTok · 豆包 Doubao TikTok Ads  抖音广告 Douyin ads TikTok 短视频 TikTok videos 抖音短视频 Douyin videos 中国短视频 Short video in China 中国大模型 API Model APIs in China 豆包 Doubao", "HUAWEI": "华为 云基础设施 Cloud infrastructure 云基础设施 Cloud 华为云 Huawei Cloud", "YMTC": "长江存储 NAND 闪存 NAND flash ", "JASM": "熊本晶圆厂 晶圆制造 Wafer fabrication ", "0700": "腾讯 微信 · 云计算 · 广告 WeChat · Cloud · Ads  微信广告 WeChat ads 微信社交 WeChat social 中国云基础设施 Cloud in China 腾讯云 Tencent Cloud", "BABA": "阿里巴巴 电商 · 阿里云 · 通义千问 E-commerce · Alibaba Cloud · Qwen  中国云基础设施 Cloud in China 中国大模型 API Model APIs in China 中国网络零售 Online retail in China 阿里云 Alibaba Cloud 淘宝电商 Taobao", "BIDU": "百度 搜索广告 · 文心 Search ads · ERNIE  在线营销 Online marketing 百度搜索 Baidu Search 中国大模型 API Model APIs in China", "JD": "京东 电商零售 Online retail  京东零售 JD Retail", "1024": "快手 短视频 · 在线营销 Short videos · Online marketing  在线营销 Online marketing 短视频 Short videos", "1810": "小米 智能手机 Smartphones  小米 15 Xiaomi 15", "0981": "中芯国际 晶圆代工 Foundry Foundry 晶圆代工", "002475": "立讯精密 消费电子组装 Electronics assembly  AirPods 制造 AirPods manufacturing", "300750": "宁德时代 动力电池 EV batteries EV 动力电池 动力电芯 EV battery cells 动力电池装机 EV battery installations", "002594": "比亚迪 新能源汽车 · 动力电池 New energy vehicles · EV batteries  动力电池装机 EV battery installations 纯电动汽车 Battery electric vehicles", "9984": "软银集团 投资 · AI 基础设施 Investment · AI infrastructure  融资参与 Funding round", "8035": "东京电子 涂胶显影设备 Coaters and developers ", "4063": "信越化学 硅片 Silicon wafers  300mm 硅片 300 mm wafers", "285A": "铠侠 NAND 闪存 NAND flash ", "SONY": "索尼 图像传感器 · 游戏主机 Image sensors · Game consoles 熊本合资厂出资 Kumamoto joint venture 相机传感器 Camera sensors PlayStation ", "7974": "任天堂 游戏主机 Game consoles  任天堂主机 Nintendo consoles", "TM": "丰田 汽车 Automotive  熊本合资厂出资 Kumamoto joint venture 电动汽车 Electric vehicles", "6752": "松下 动力电池 EV batteries EV 动力电池 动力电芯 EV battery cells 方形电芯 Prismatic cells 动力电池装机 EV battery installations", "6902": "电装 汽车零部件 Auto components  熊本合资厂出资 Kumamoto joint venture", "035420": "NAVER 搜索 · 地图 · 云计算 Search · Maps · Cloud  Naver 搜索 Naver Search 韩国地图导航 Korean navigation apps", "035720": "Kakao 社交 · 广告 · 地图 Social media · Ads · Maps  展示广告 Display ads KakaoTalk", "005380": "现代汽车 汽车 Automotive  电动汽车 Electric vehicles", "000270": "起亚 汽车 Automotive  电动汽车 Electric vehicles", "373220": "LG 新能源 动力电池 EV batteries EV 动力电池 动力电芯 EV battery cells NCMA 软包电芯 NCMA pouch cells 动力电池装机 EV battery installations", "006400": "三星 SDI 动力电池 EV batteries EV 动力电池", "034220": "LG 显示 OLED 面板 OLED panels ", "ORCL": "甲骨文 云基础设施 Cloud infrastructure 云基础设施 Cloud Stargate 数据中心 Stargate data centers", "SNAP": "Snap Snapchat 广告 Snapchat ads  Snapchat Ads", "PINS": "Pinterest 视觉搜索广告 Visual search ads  Pinterest Ads", "RDDT": "Reddit 社区广告 Community ads ", "TTD": "The Trade Desk 程序化广告购买 Programmatic ad buying  程序化广告采购"}
