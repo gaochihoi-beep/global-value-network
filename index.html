@@ -80,9 +80,10 @@ html[lang=en] .tabs button{padding-inline:4px}html[lang=en] .tools{font-size:13p
 .tf .lane.sel,.tf .lane:hover{background:transparent}
 .lane.sel span,.lane:hover span{background:#1c3349;border-radius:5px}
 .lane.sel svg,.lane:hover svg{filter:brightness(1.12)}
+@media(max-width:680px){.tf-chart{--flow-width:10px}}
 </style></head><body>
 <header><svg width="40" height="40" viewBox="0 0 40 40" stroke="#59e6c6" fill="#59e6c6" stroke-width="2"><path fill="none" d="M7 12L25 5L33 27L15 34Z M7 12L33 27M15 34L25 5"/><circle cx="7" cy="12" r="4"/><circle cx="25" cy="5" r="4"/><circle cx="33" cy="27" r="4"/><circle cx="15" cy="34" r="4"/></svg><div><h1>全球企业价值网络</h1><small>GLOBAL CORPORATE VALUE NETWORK</small></div>
-<div class="search"><input type="search" id="q" placeholder="搜索企业、股票代码或产品  /"><div id="hits"></div></div><div class="sub" id="notice"></div><button id="update">↻ 更新市值</button><button onclick="$('info').showModal()">数据说明</button><a id="language" href="en.html?v=flows1" hreflang="en" lang="en">English ⇄</a></header>
+<div class="search"><input type="search" id="q" placeholder="搜索企业、股票代码或产品  /"><div id="hits"></div></div><div class="sub" id="notice"></div><button id="update">↻ 更新市值</button><button onclick="$('info').showModal()">数据说明</button><a id="language" href="en.html?v=flows2" hreflang="en" lang="en">English ⇄</a></header>
 
 <nav id="nav"></nav>
 <div class="tools"><select id="region" aria-label="地区"><option value="">全部地区</option><option>中国</option><option>日本</option><option>韩国</option><option>美国</option><option>中国台湾</option></select><select id="sector" aria-label="行业"><option value="">全部行业</option></select><select id="metric" aria-label="节点大小"><option>市值 · 面积比例</option><option>市值 · 对数</option><option>等大 Logo</option></select>
@@ -755,7 +756,7 @@ function showTrade(){
   const incoming=t==='inc',rs=rankings[t]
   return '<div class="branch '+t+'"><strong>'+direction[t]+'</strong>'+rs.map(({k,[t]:v},i)=>{
    const y=26+(2.5-i)*36,d=incoming?'M0 26 C46 26 54 '+y+' 100 '+y:'M0 '+y+' C46 '+y+' 54 26 100 26'
-   const ribbon=`<svg viewBox="0 0 100 52" preserveAspectRatio="none" aria-hidden="true"><path d="${d}" stroke="currentColor" fill="none" stroke-width="${1+12*Math.sqrt(v/max)}"/></svg>`
+   const ribbon=`<svg viewBox="0 0 100 52" preserveAspectRatio="none" aria-hidden="true"><path d="${d}" stroke="currentColor" fill="none" vector-effect="non-scaling-stroke" style="stroke-width:calc(var(--flow-width, 15px) * ${v/max})"/></svg>`
    return `<button class="lane ${k===peer?'sel':''}" onclick="changeFlow('peer','${k}')" title="${markets[incoming?k:hub]} → ${markets[incoming?hub:k]} · ${cash(v)}"><span>${flag(k)}<b>${markets[k]}</b><em>${cash(v)}</em></span>${ribbon}</button>`
   }).join('')+(!rs.length?'<p>—</p>':'')+'</div>'
  }
@@ -774,7 +775,7 @@ function showTrade(){
  }).join('')}</div>
  <div class="tf-grid"><div class="tf-box">
  <div class="tf-chart">${branch('inc')}<div class="hub"><strong>→</strong><div>${flag(hub)}<b>${markets[hub]}</b></div><strong>→</strong></div>${branch('out')}</div>
- <div class="tf-meta">${l('左右各列前六名，线宽按金额平方根缩放。点伙伴查看双向明细。','Up to six leaders per side. Width scales with the square root of value. Select a partner for both directions.')}</div></div>
+ <div class="tf-meta">${l('左右各列前六名，进出口共用同一比例尺，线宽与金额成正比。点伙伴查看双向明细。','Up to six leaders per side. Width is proportional to value on a shared scale for imports and exports. Select a partner for both directions.')}</div></div>
  <div class="tf-box pair"><div class="tf-picks">${pick('tf-partner','peer',l('贸易伙伴','Partner'),valid.map(x=>row(x.k,'peer')+optionName(x.k)+'</option>').join(''))}<button onclick="let p=trade.peer;trade.peer=trade.hub;trade.hub=p;showTrade()">⇄ ${l('反转','Swap')}</button></div>
  <p class="sub">${categories[cat]}</p>
  ${[[hub,peer,pair.out],[peer,hub,pair.inc]].map(([a,b,v])=>`<div class="tf-line"><span>${country(a)} → ${country(b)}</span><b>${cash(v)}</b> ${yoy(v,num(a,b,2023))}</div>`).join('')}
